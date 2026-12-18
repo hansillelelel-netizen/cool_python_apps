@@ -1,19 +1,26 @@
-from instabot import Bot
-bot = Bot()
-bot.login(username="", password="")
+Connecting to Private IG Sniffer...
+============================================================
+SCAN RESULTS:
+============================================================
 
-######  upload a picture #######
-bot.upload_photo("yoda.jpg", caption="biscuit eating baby")
+Initializing Private IG Sniffer for: @naginaya_
+Searching for collaborated posts...
+1010101010101010101010101
+1 --------------------- 1
+0 ||  0101010101010  || 0	 ___ _   _ ____ _____   _     ____ ____      _    __  __                            
+1 ||  1010101010X10  || 1	|_ _| \ | / ___|_   _| / \   / ___|  _  \   / \  |  \/  |        {O}
+0 ||  01010***10101  || 0	 | ||  \| \___ \ | |  / _ \ | |  _| |_) |  / _ \ | |\/| |        {B}
+1 ||  101*=====*101  || 1	 | || |\  |___) || | / ___ \| |_| |  _ <  / ___ \| |  | |        {I}
+0 ||  010*=====*101  || 0	|___|_| \_|____/ |_|/_/ __\_\\____|_| \_\/_/ __\_\_|  |_|        {T}
+1 ||  1010*===*1010  || 1	|  _ \ _ __(_)_   _    / ___|_ __  (_) / _| / _| ___  _ __       {O}
+0 ||  01*=====*     *|| 0	| |_) | '__| \ \ / /   \___ \ '_ \ | || |_ | |_ / _ \| '__|      {U}
+1 ||  1*======   @   || 1	|  __/| |  | |\ V /     ___) | | | | ||  _||  _|  __/| |         {K}
+0 ||  *=======*     *|| 0	|_|   |_|  |_| \_/2.4.1|____/|_| |_|_||_|  |_|  \___||_|         {A}
+1 ||  *===========*  *| 1
+0 ------------------*  01
+1010101010101010101010101
+[06:58:30] 	[INFO] 		Fetching only collaborated posts (if available)...
+[06:58:30] 	[429] 		[ERROR] 		Something went wrong
 
-######  follow someone #######
-bot.follow("elonrmuskk")
-
-######  send a message #######
-bot.send_message("Hello from Dhaval", ['user1','user2'])
-
-######  get follower info #######
-my_followers = bot.get_user_followers("dhavalsays")
-for follower in my_followers:
-    print(follower)
-
-bot.unfollow_everyone()
+============================================================
+Scan completed successfully
